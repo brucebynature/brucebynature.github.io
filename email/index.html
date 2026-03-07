@@ -357,21 +357,12 @@
   }
   .success__discord:active { transform: scale(0.97); }
   @media (max-width: 768px) {
-    .page {
-    display: flex;
-    flex-direction: column; padding: 2rem 1.25rem 3rem; }
-    .ambient--1 { width: 350px; height: 350px; filter: blur(90px); }
-      will-change: auto;
-    .ambient--2 { width: 280px; height: 280px; filter: blur(90px); }
-      will-change: auto;
+    .page { padding: 2rem 1.25rem 3rem; }
+    .ambient--1 { width: 350px; height: 350px; filter: blur(90px); will-change: auto; }
+    .ambient--2 { width: 280px; height: 280px; filter: blur(90px); will-change: auto; }
   }
   @media (max-width: 540px) {
-    .page {
-    display: flex;
-    flex-direction: column;
-      padding: 2rem 1rem 2rem;
-      padding-bottom: calc(2rem + env(safe-area-inset-bottom, 0px));
-    }
+    .page { padding: 2rem 1rem 2rem; }
     .nav {
       padding: 1rem 1.25rem;
     }
